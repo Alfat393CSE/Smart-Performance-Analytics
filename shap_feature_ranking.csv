@@ -1,0 +1,120 @@
+Feature,Mean_Abs_SHAP,Rank
+num__gpa_avg,0.11703492167368673,1
+num__gpa_3rd_last_year_value,0.025131920145588536,2
+num__gpa_avg_previous,0.025048031951369808,3
+num__gpa_last_year_value,0.020330098575908395,4
+num__gpa_2nd_last_year_value,0.018276501342330487,5
+num__gpa_last_year,0.016852468277984832,6
+num__gpa_3rd_last_year,0.01458683680518999,7
+num__gpa_2nd_last_year,0.010828315606152748,8
+num__gpa_trend_long,0.010524749254379347,9
+num__gpa_trend_recent,0.010046815094800262,10
+cat__family_income_65000-80000 ৳,0.0027361093255202315,11
+num__enrolled_in_class,0.0022831945985260504,12
+cat__resource_access_Low,0.0013976118313678587,13
+cat__commuting_distance_10-20 km,0.0012039508804112648,14
+cat__sleep_hours_8-10 hours,0.001163827319579358,15
+cat__tutoring_hours_15-20 hours,0.001154466789119874,16
+cat__commuting_distance_1-10 km,0.000975994824497466,17
+"cat__missing_resources_Study materials, Library access",0.0007807986752852382,18
+cat__commuting_distance_20-30 km,0.0007548068350100534,19
+"cat__missing_resources_Books, Study materials",0.000736454204257437,20
+cat__tutoring_hours_5-10 hours,0.0006016543707823834,21
+cat__study_hours_11-20 hours,0.0005970116157106541,22
+cat__gender_Male,0.0005515406143059993,23
+cat__parental_involvement_Slightly involved,0.0005318420221109185,24
+cat__tutoring_hours_20-25 hours,0.0005162880322885445,25
+cat__parental_involvement_Not involved at all,0.0005137712885126542,26
+cat__institution_type_Public,0.0005137232890389543,27
+cat__extracurricular_activity_Never,0.00048737902310279195,28
+cat__weekly_attendance_1-2 days,0.00047442306401485664,29
+"cat__missing_resources_Internet access, Study materials, Online courses",0.00046435575103936433,30
+num__Parental_involvement_num,0.00038551926923121254,31
+cat__parental_involvement_Moderately involved,0.00032183006990764337,32
+cat__resource_access_High,0.00031831464434592247,33
+cat__study_hours_5-10 hours,0.0003138873255235057,34
+cat__family_income_10000-25000 ৳,0.0002908533652606648,35
+cat__family_income_less than 10000 ৳,0.00027943954421075364,36
+"cat__missing_resources_Online courses, Tutoring support",0.00026978438734262745,37
+cat__parental_involvement_Highly involved,0.00026303293164313586,38
+cat__sleep_hours_6-8 hours,0.0002601653748505674,39
+cat__family_income_40000-65000 ৳,0.0002545235044056924,40
+cat__tutoring_hours_10-15 hours,0.00025211238435671695,41
+cat__commuting_distance_Less than 1 km,0.00024504379156206336,42
+"cat__missing_resources_Internet access, Online courses, Tutoring support",0.0002448824699936967,43
+"cat__missing_resources_Books, Study materials, Library access",0.00024098341579921074,44
+"cat__missing_resources_Internet access, Online courses, Library access",0.0002382917029921032,45
+cat__teaching_quality_Excellent,0.00023100107886675115,46
+cat__missing_resources_No lacking,0.00022766072522113244,47
+cat__physical_activity_hours_1-2 hours,0.00021941771821943346,48
+"cat__missing_resources_Online courses, Library access",0.00020841014307882376,49
+cat__weekly_attendance_5-6 days,0.00019581708412838624,50
+"cat__missing_resources_Study materials, Online courses",0.00018280429812652212,51
+"cat__missing_resources_Books, Study materials, Online courses",0.00018155521951440645,52
+cat__commuting_distance_30-40 km,0.0001693817112996783,53
+"cat__missing_resources_Library access, Tutoring support",0.0001657706435484984,54
+num__Resource_accessibility_score,0.00016488966082123786,55
+cat__extracurricular_activity_Occasionally,0.00016153216578811524,56
+cat__weekly_attendance_3-4 days,0.0001607764184498817,57
+cat__study_hours_21-30 hours,0.00015979342629062545,58
+"cat__missing_resources_Books, Online courses, Library access",0.00015176476693825903,59
+cat__teaching_quality_Fair,0.0001512063076873912,60
+cat__physical_activity_hours_Less than 1 hour,0.00014616547924198485,61
+cat__study_hours_less than 5 hours,0.00013486575695530233,62
+cat__sleep_hours_4-6 hours,0.0001299739082968523,63
+cat__missing_resources_Books,0.0001251394672920488,64
+cat__family_income_25000-40000 ৳,0.00012283104791775665,65
+"cat__missing_resources_Books, Internet access, Online courses",0.00011500060613458509,66
+"cat__missing_resources_Internet access, Library access",0.00011269303676001668,67
+"cat__missing_resources_Internet access, Study materials, Library access",0.00010165873119033073,68
+"cat__missing_resources_Books, Tutoring support",9.162227793172355e-05,69
+cat__sleep_hours_More than 10 hours,9.004738996751336e-05,70
+cat__teaching_quality_Very Good,8.677730962905184e-05,71
+cat__extracurricular_activity_Always,8.269384726069998e-05,72
+cat__missing_resources_Study materials,8.167748388183146e-05,73
+"cat__missing_resources_Books, Internet access, Study materials, Online courses, Library access",7.503542323262145e-05,74
+cat__institution_type_Private,7.386441513533054e-05,75
+cat__missing_resources_Online courses,6.724520926052611e-05,76
+cat__missing_resources_Tutoring support,6.63582019502455e-05,77
+"cat__missing_resources_Study materials, Library access, Tutoring support",5.896003383809978e-05,78
+"cat__missing_resources_Study materials, Tutoring support",5.705921824410753e-05,79
+"cat__missing_resources_Internet access, Study materials, Online courses, Library access, Tutoring support",5.596481836211066e-05,80
+"cat__missing_resources_Books, Internet access, Study materials, Online courses, Library access, Tutoring support",5.33498768224114e-05,81
+cat__physical_activity_hours_3-4 hours,5.135303835852423e-05,82
+"cat__missing_resources_Internet access, Tutoring support",4.080861273085569e-05,83
+"cat__missing_resources_Books, Library access",3.975736188212704e-05,84
+cat__parental_involvement_Very actively involved,3.896459326708954e-05,85
+cat__sleep_hours_Less than 4 hours,3.071514987935252e-05,86
+cat__teaching_quality_Poor,2.900433214282203e-05,87
+"cat__missing_resources_Internet access, Online courses",2.8805355525097693e-05,88
+cat__gender_Female,1.3321229921945994e-05,89
+"cat__missing_resources_Internet access, Library access, Tutoring support",0.0,90
+cat__missing_resources_Internet access,0.0,91
+"cat__missing_resources_Books, Online courses, Tutoring support",0.0,92
+"cat__missing_resources_Books, Study materials, Library access, Tutoring support",0.0,93
+"cat__missing_resources_Books, Study materials, Tutoring support",0.0,94
+"cat__missing_resources_Books, Study materials, Online courses, Library access, Tutoring support",0.0,95
+"cat__missing_resources_Books, Internet access, Study materials, Online courses",0.0,96
+cat__resource_access_Medium,0.0,97
+"cat__missing_resources_Books, Internet access",0.0,98
+"cat__missing_resources_Books, Internet access, Online courses, Library access",0.0,99
+"cat__missing_resources_Books, Internet access, Tutoring support",0.0,100
+"cat__missing_resources_Books, Internet access, Study materials",0.0,101
+"cat__missing_resources_Books, Study materials, Online courses, Library access",0.0,102
+"cat__missing_resources_Books, Online courses",0.0,103
+"cat__missing_resources_Study materials, Online courses, Library access, Tutoring support",0.0,104
+"cat__missing_resources_Study materials, Online courses, Library access",0.0,105
+"cat__missing_resources_Study materials, Online courses, Tutoring support",0.0,106
+"cat__missing_resources_Internet access, Study materials, Library access, Tutoring support",0.0,107
+"cat__missing_resources_Internet access, Study materials",0.0,108
+cat__missing_resources_Library access,0.0,109
+"cat__missing_resources_No lacking, Study materials, Library access",0.0,110
+"cat__missing_resources_Online courses, Library access, Tutoring support",0.0,111
+"cat__missing_resources_Internet access, Study materials, Tutoring support",0.0,112
+"cat__missing_resources_Internet access, Study materials, Online courses, Tutoring support",0.0,113
+"cat__missing_resources_Internet access, Study materials, Online courses, Library access",0.0,114
+cat__teaching_quality_Good,0.0,115
+"cat__disability_status_No, I don't have a physical disability",0.0,116
+cat__family_income_250000,0.0,117
+cat__physical_activity_hours_Never,0.0,118
+cat__physical_activity_hours_5-6 hours,0.0,119
